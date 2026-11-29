@@ -109,4 +109,42 @@ Your data belongs to you.
 - No additional AI token consumption.
 - No subscription required.
 - No analytics or tracking implemented by the extension.
-- No
+- No external storage required.
+
+Folders, highlights, and annotations are stored locally in your browser.
+
+🎯 Who Is This For?
+
+Students organizing study materials.
+
+Researchers collecting important information.
+
+Developers managing technical conversations.
+
+Professionals organizing projects.
+
+Anyone who uses ChatGPT regularly.
+
+🛠️ Development Status
+
+This project is currently in beta. The highlighting toolbar has been confirmed working in Firefox. Additional compatibility and reliability testing is ongoing.
+
+Changes to ChatGPT's website may occasionally require extension updates.
+
+⭐ Support the Project
+
+If you find this extension useful:
+
+Give this repository a star.
+
+Share it with others.
+
+Report bugs through GitHub Issues.
+
+Suggest new quality-of-life features.
+
+Contributions, code reviews, and feedback are welcome!
+
+📄 License
+
+This project is licensed under the MIT License. See LICENSE for details.
