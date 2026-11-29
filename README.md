@@ -1,3 +1,4 @@
+> **Note:** This extension was entirely vibe-coded using ChatGPT, Codex, and Gemini, with a focus on simplicity, privacy, functionality, and user experience.
 # ChatGPT Folders & Highlighter
 
 **Organize smarter. Highlight what matters. Stay productive.**
